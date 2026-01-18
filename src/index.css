@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Psychotherapist Portfolio - Navy Blue, Grey & White Theme
+   A calming, professional aesthetic for mental health services
+   All colors in HSL format */
+
+@layer base {
+  :root {
+    /* Navy Blue Primary Palette */
+    --primary: 220 60% 25%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 220 55% 35%;
+    --primary-dark: 220 65% 18%;
+    
+    /* Clean White Background */
+    --background: 0 0% 100%;
+    --foreground: 220 25% 15%;
+    
+    /* Grey Neutral Tones */
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 10% 45%;
+    
+    /* Card & Surface */
+    --card: 0 0% 100%;
+    --card-foreground: 220 25% 15%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 25% 15%;
+    
+    /* Secondary - Soft Grey */
+    --secondary: 220 15% 92%;
+    --secondary-foreground: 220 25% 20%;
+    
+    /* Accent - Subtle Navy */
+    --accent: 220 40% 94%;
+    --accent-foreground: 220 60% 25%;
+    
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Success */
+    --success: 142 72% 29%;
+    --success-foreground: 0 0% 100%;
+    
+    /* Warning */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    
+    /* Borders & Inputs */
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 220 60% 25%;
+    
+    --radius: 0.5rem;
+    
+    /* Sidebar */
+    --sidebar-background: 220 60% 20%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 0 0% 100%;
+    --sidebar-primary-foreground: 220 60% 20%;
+    --sidebar-accent: 220 55% 28%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 220 50% 30%;
+    --sidebar-ring: 220 60% 45%;
+    
+    /* Chart Colors */
+    --chart-1: 220 60% 25%;
+    --chart-2: 220 45% 45%;
+    --chart-3: 220 30% 65%;
+    --chart-4: 142 72% 29%;
+    --chart-5: 38 92% 50%;
+  }
+
+  .dark {
+    --primary: 220 50% 70%;
+    --primary-foreground: 220 60% 15%;
+    --primary-light: 220 45% 60%;
+    --primary-dark: 220 55% 80%;
+    
+    --background: 220 25% 10%;
+    --foreground: 220 15% 92%;
+    
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 10% 60%;
+    
+    --card: 220 22% 14%;
+    --card-foreground: 220 15% 92%;
+    
+    --popover: 220 22% 14%;
+    --popover-foreground: 220 15% 92%;
+    
+    --secondary: 220 20% 22%;
+    --secondary-foreground: 220 15% 90%;
+    
+    --accent: 220 30% 25%;
+    --accent-foreground: 220 50% 80%;
+    
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --success: 142 50% 45%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 38 80% 55%;
+    --warning-foreground: 0 0% 10%;
+    
+    --border: 220 20% 25%;
+    --input: 220 20% 25%;
+    --ring: 220 50% 60%;
+    
+    --sidebar-background: 220 30% 12%;
+    --sidebar-foreground: 220 15% 92%;
+    --sidebar-primary: 220 50% 70%;
+    --sidebar-primary-foreground: 220 30% 12%;
+    --sidebar-accent: 220 25% 20%;
+    --sidebar-accent-foreground: 220 15% 92%;
+    --sidebar-border: 220 25% 22%;
+    --sidebar-ring: 220 50% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight text-foreground;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .gradient-navy {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--primary-light)) 100%);
+  }
+  
+  .gradient-subtle {
+    background: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--muted)) 100%);
+  }
+}
